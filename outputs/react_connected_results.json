@@ -1,0 +1,54 @@
+{
+  "passed": 12,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Citizen login in React connected to local backend",
+      "passed": true
+    },
+    {
+      "name": "Location selection and form handler preserved",
+      "passed": true
+    },
+    {
+      "name": "React report form commits real agent complaint CP-601A57450BD7",
+      "passed": true
+    },
+    {
+      "name": "Citizen history receives committed complaint",
+      "passed": true
+    },
+    {
+      "name": "Roads authority role login",
+      "passed": true
+    },
+    {
+      "name": "Authority complaint location displayed as actual coordinate pin",
+      "passed": true
+    },
+    {
+      "name": "Authority acknowledgement and work assignment via React dialog",
+      "passed": true
+    },
+    {
+      "name": "Explicit vehicle simulation started through real backend",
+      "passed": true
+    },
+    {
+      "name": "Reporter sees actual persisted simulated tracking marker",
+      "passed": true
+    },
+    {
+      "name": "Officer stops sharing and citizen tracking updates",
+      "passed": true
+    },
+    {
+      "name": "API calls use a separate backend origin (no same-origin proxy)",
+      "passed": true
+    },
+    {
+      "name": "No uncaught connected-browser errors",
+      "passed": true
+    }
+  ]
+}

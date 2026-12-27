@@ -1,0 +1,54 @@
+{
+  "passed": 12,
+  "failed": 0,
+  "results": [
+    {
+      "name": "API default origin",
+      "passed": true
+    },
+    {
+      "name": "Configured API origin",
+      "passed": true
+    },
+    {
+      "name": "Civic status stages",
+      "passed": true
+    },
+    {
+      "name": "Private service stages",
+      "passed": true
+    },
+    {
+      "name": "Evidence scores from stored observation",
+      "passed": true
+    },
+    {
+      "name": "No false score when missing",
+      "passed": true
+    },
+    {
+      "name": "Location plot markup",
+      "passed": true
+    },
+    {
+      "name": "Tracking source controls",
+      "passed": true
+    },
+    {
+      "name": "Citizen map privacy language",
+      "passed": true
+    },
+    {
+      "name": "Authority location queue",
+      "passed": true
+    },
+    {
+      "name": "Pinned actual coordinate validation",
+      "passed": true
+    },
+    {
+      "name": "Department scopes presented",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+import {build} from 'esbuild';
+import {mkdir,copyFile,readFile,writeFile} from 'node:fs/promises';
+await mkdir('dist',{recursive:true});
+await build({entryPoints:['src/workflows.js'],bundle:true,minify:true,sourcemap:false,outfile:'dist/app.js',format:'iife',platform:'browser',target:['es2020'],legalComments:'inline',define:{'process.env.NODE_ENV':'"production"'}});
+for(const name of ['index.html','style.css','config.js'])await copyFile('public/'+name,'dist/'+name);
+const template=await readFile('demo/preview-template.html','utf8');
+const css=await readFile('dist/style.css','utf8');
+const app=await readFile('dist/app.js','utf8');
+await writeFile('dist/preview.html',template.replace('/*__APP_CSS__*/',()=>css).replace('/*__APP_JS__*/',()=>app));
+console.log('React build and standalone preview: dist/');
